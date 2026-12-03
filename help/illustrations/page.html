@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Demo</title>
+<link rel="stylesheet" href="css/ol.css">
+<link rel="stylesheet" href="css/elevationProfile.css">
+<style>
+  html, body { margin: 0; height: 100%; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; }
+  #header { height: 44px; background: #2b3e50; color: #fff; display: flex; align-items: center; gap: 12px; padding: 0 14px; }
+  #header .logo { font-weight: bold; font-size: 18px; letter-spacing: 0.5px; }
+  #header .title { font-size: 16px; opacity: 0.9; }
+  #content { position: absolute; top: 44px; bottom: 0; left: 0; right: 0; display: flex; flex-direction: column; }
+  #mapmenu { position: absolute; top: 0; bottom: 0; left: 0; width: 46px; background: #3a3a3a; z-index: 10; }
+  #mapmenu ul { list-style: none; margin: 0; padding: 6px 0; }
+  #mapmenu li a { display: block; width: 46px; height: 42px; }
+  #mapmenu li .icon { display: block; width: 26px; height: 26px; margin: 8px 10px; border-radius: 3px; background: #777; }
+  #mapmenu li.elevationprofile .icon { background-color: transparent; filter: invert(1); }
+  #mapmenu li.active a { background: #0094d6; }
+  #mapwrap { position: absolute; top: 0; left: 46px; right: 0; bottom: 0; display: flex; flex-direction: column; }
+  #map { flex: 1 1 auto; position: relative; }
+  #bottom-dock { display: none; flex: 0 0 42%; position: relative; border-top: 1px solid #ccc; box-shadow: 0 -2px 6px rgb(0 0 0 / 15%); }
+  #bottom-dock .tab-pane { display: none; height: 100%; }
+  #bottom-dock .tab-pane.active { display: block; }
+  #message { position: absolute; top: 10px; left: 60px; right: 60px; z-index: 20; }
+  .alert { padding: 8px 12px; border-radius: 4px; margin-bottom: 6px; background: #fcf8e3; border: 1px solid #fbeed5; }
+  .alert-error { background: #f2dede; border-color: #eed3d7; color: #b94a48; }
+  .ol-zoom { top: 10px; left: auto; right: 10px; }
+</style></head>
+<body>
+<div id="header"><span class="logo">Lizmap</span><span class="title">Vallée - démonstration</span></div>
+<div id="content">
+  <div id="mapmenu"><ul class="nav-list">
+    <li class="elevationprofile nav-bottomdock"><a href="#elevationprofile"><span class="icon"></span></a></li>
+  </ul></div>
+  <div id="mapwrap">
+    <div id="map"><div id="message"></div></div>
+    <div id="bottom-dock"><div class="tabbable"><div id="bottom-dock-content" class="tab-content">
+      <div class="tab-pane" id="elevationprofile"><div id="elevationprofile-container"></div></div>
+    </div></div></div>
+  </div>
+</div>
+<script src="harness.bundle.js"></script>
+</body></html>

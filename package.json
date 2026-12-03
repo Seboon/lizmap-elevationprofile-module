@@ -1,0 +1,20 @@
+{
+  "name": "lizmap-elevationprofile-module",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Build and tests of the elevationProfile Lizmap module",
+  "license": "MPL-2.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/test_bundle.mjs"
+  },
+  "dependencies": {
+    "lit-html": "^3.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "jsdom": "^24.0.0",
+    "ol": "^10.11.0"
+  }
+}

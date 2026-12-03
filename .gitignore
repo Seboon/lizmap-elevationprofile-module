@@ -1,0 +1,8 @@
+node_modules/
+help/build/
+dist/
+.DS_Store
+__pycache__/
+help/illustrations/node_modules/
+help/illustrations/out/
+help/illustrations/diag/

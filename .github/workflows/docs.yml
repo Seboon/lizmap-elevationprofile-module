@@ -1,0 +1,44 @@
+# Publish the documentation (French + English) on GitHub Pages:
+# https://seboon.github.io/lizmap-elevationprofile-module/
+# One-time setup in the repository: Settings > Pages > Source: "GitHub Actions".
+name: Documentation
+
+on:
+  push:
+    branches: [main]
+    paths: ["help/source/**", "help/build_doc.py", "elevationProfile/module.xml", ".github/workflows/docs.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r help/requirements.txt
+      - name: Build the documentation
+        run: python help/build_doc.py help/build/html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: help/build/html
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,12 @@
+{
+  "name": "elevationprofile-doc-illustrations",
+  "private": true,
+  "type": "module",
+  "description": "Screenshots and diagrams of the documentation",
+  "license": "MPL-2.0",
+  "dependencies": {
+    "esbuild": "^0.25.0",
+    "ol": "^10.11.0",
+    "playwright-core": "^1.50.0"
+  }
+}

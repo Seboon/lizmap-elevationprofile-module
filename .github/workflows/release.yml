@@ -1,0 +1,54 @@
+# When a GitHub release is published:
+#   1. check that the tag is the version of elevationProfile/module.xml,
+#   2. check that the built JavaScript is up to date with src/ (npm run build),
+#   3. run the tests,
+#   4. attach lizmap-elevationprofile-module-<version>.zip (folder elevationProfile, to copy
+#      into lizmap/lizmap-modules/) to the release.
+# The release tag must be the version of module.xml (e.g. 1.0.0 or v1.0.0).
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check the tag against module.xml
+        id: version
+        run: |
+          VERSION=$(sed -n 's:.*<version[^>]*>\(.*\)</version>.*:\1:p' elevationProfile/module.xml)
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          if [ "${TAG#v}" != "$VERSION" ]; then
+            echo "::error::Tag $TAG does not match version $VERSION in module.xml"
+            exit 1
+          fi
+
+      - name: Build and test
+        run: |
+          npm ci
+          npm run build
+          git diff --exit-code -- elevationProfile/install/www/elevationprofile/js/ \
+            || { echo "::error::Run npm run build and commit the built JavaScript"; exit 1; }
+          npm test
+
+      - name: Attach the zip to the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ZIP="lizmap-elevationprofile-module-${{ steps.version.outputs.version }}.zip"
+          zip -qr "$ZIP" elevationProfile README.md LICENSE CHANGELOG.md
+          gh release upload "$TAG" "$ZIP" --clobber
