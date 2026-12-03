@@ -16,7 +16,7 @@ Who does what
                  │  checks the access to the project, as the map does
                  │  adds the user identity (X-Lizmap-User…)
                  v
-              QGIS Server ── ElevationProfile plugin ──> JSON
+              QGIS Server ── Elevation Profile Server plugin ──> JSON
                  │  layer rights (lizmap_server)
                  │  layers excluded from the WMS left out
 

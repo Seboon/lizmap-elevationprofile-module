@@ -9,7 +9,7 @@ symbology and colours set in QGIS Desktop.
 **Documentation (French / English): https://seboon.github.io/lizmap-elevationprofile-module/**
 (sources in `help/`).
 
-The profiles are computed by the **[ElevationProfile](https://github.com/Seboon/elevationProfile)
+The profiles are computed by the **[Elevation Profile Server](https://github.com/Seboon/elevationProfileServer)
 QGIS Server plugin**, which must be installed on the QGIS Server used by Lizmap. This module shows
 the tool and relays its requests to QGIS Server with the Lizmap user identity, so that the layer
 access rights apply.

@@ -37,7 +37,7 @@ Testez l'adresse ``index.php/elevationprofile/service?repository=…&project=…
 « Impossible de calculer le profil »
 ------------------------------------
 
-Regardez les journaux de QGIS Server (lignes ``ElevationProfile``) et
+Regardez les journaux de QGIS Server (lignes ``Elevation Profile Server``) et
 ``lizmap/var/log/errors.log``. Pour Copernicus, QGIS Server doit pouvoir accéder à Internet
 (``GDAL_HTTP_PROXY`` derrière un proxy).
 

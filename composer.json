@@ -1,7 +1,7 @@
 {
     "name": "seboon/lizmap-elevationprofile-module",
     "type": "jelix-module",
-    "description": "Jelix module for Lizmap Web Client: the elevation profile tool of the Lizmap fork Seboon/lizmap-web-client in the bottom dock, computed by the ElevationProfile QGIS Server plugin",
+    "description": "Jelix module for Lizmap Web Client: the elevation profile tool of the Lizmap fork Seboon/lizmap-web-client in the bottom dock, computed by the Elevation Profile Server QGIS Server plugin",
     "keywords": ["module", "jelix", "lizmap", "elevation", "profile", "dem", "qgis-server"],
     "homepage": "https://github.com/Seboon/lizmap-elevationprofile-module",
     "license": "MPL-2.0",

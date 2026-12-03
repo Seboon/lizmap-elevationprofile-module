@@ -37,7 +37,7 @@ Test the URL ``index.php/elevationprofile/service?repository=…&project=…&REQ
 "Unable to compute the elevation profile"
 -----------------------------------------
 
-Look at the QGIS Server logs (``ElevationProfile`` lines) and ``lizmap/var/log/errors.log``.
+Look at the QGIS Server logs (``Elevation Profile Server`` lines) and ``lizmap/var/log/errors.log``.
 For Copernicus, QGIS Server must be able to reach the Internet (``GDAL_HTTP_PROXY`` behind a
 proxy).
 

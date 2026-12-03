@@ -3,7 +3,7 @@
     <info id="elevationProfile@kheper3d.com" name="elevationProfile" createdate="2026-12-03">
         <version date="2026-12-03">1.0.0</version>
         <label lang="en_US">Elevation profile</label>
-        <description lang="en_US">Elevation profiles computed by the ElevationProfile QGIS Server plugin</description>
+        <description lang="en_US">Elevation profiles computed by the Elevation Profile Server QGIS Server plugin</description>
         <license URL="https://www.mozilla.org/MPL/2.0/">Mozilla Public License 2.0</license>
         <copyright>2026 Sébastien Poudroux - Kheper 3D</copyright>
         <creator name="Sébastien Poudroux" email="sebastien.poudroux@kheper3d.com"/>

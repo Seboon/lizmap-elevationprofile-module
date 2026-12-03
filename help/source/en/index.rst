@@ -28,7 +28,7 @@ The module lets you:
 * follow the **layer rights** of Lizmap: everyone only sees the layers they may read.
 
 The profile is computed by QGIS Server, with the
-`ElevationProfile <https://github.com/Seboon/elevationProfile>`_ plugin. The module shows
+`Elevation Profile Server <https://github.com/Seboon/elevationProfileServer>`_ plugin. The module shows
 the tool and relays its requests to QGIS Server.
 
 Where to start?

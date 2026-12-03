@@ -7,7 +7,7 @@ Requirements
 * **Lizmap Web Client 3.9 or 3.10**.
 * **QGIS Server** 3.34 or later, QGIS 4 included, with:
 
-  * the `ElevationProfile <https://github.com/Seboon/elevationProfile>`_ plugin 1.0.0 or
+  * the `Elevation Profile Server <https://github.com/Seboon/elevationProfileServer>`_ plugin 1.0.0 or
     later, which computes the profiles;
   * the ``lizmap_server`` plugin, as for any Lizmap installation: it applies the layer
     rights.

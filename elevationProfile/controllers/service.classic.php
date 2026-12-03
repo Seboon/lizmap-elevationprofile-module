@@ -2,7 +2,7 @@
 
 /**
  * Relay of the requests of the elevation profile panel to the
- * ElevationProfile QGIS Server plugin.
+ * Elevation Profile Server QGIS Server plugin.
  *
  * @author    Sébastien Poudroux - Kheper 3D
  * @copyright 2026 Sébastien Poudroux - Kheper 3D

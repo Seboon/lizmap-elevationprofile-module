@@ -29,7 +29,7 @@ Le module permet de :
   droit de lire.
 
 Le profil est calculé par QGIS Server, avec le plugin
-`ElevationProfile <https://github.com/Seboon/elevationProfile>`_. Le module affiche l'outil
+`Elevation Profile Server <https://github.com/Seboon/elevationProfileServer>`_. Le module affiche l'outil
 et transmet ses requêtes à QGIS Server.
 
 Par où commencer ?

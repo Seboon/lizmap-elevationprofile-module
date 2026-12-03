@@ -1,7 +1,7 @@
 # Illustrations of the documentation
 
 Screenshots and diagrams of the documentation of this module and of the
-[ElevationProfile](https://github.com/Seboon/elevationProfile) QGIS Server plugin.
+[Elevation Profile Server](https://github.com/Seboon/elevationProfileServer) QGIS Server plugin.
 
 ## Screenshots of the tool
 

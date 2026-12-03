@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Request of the PROFILE service of the ElevationProfile QGIS Server plugin.
+ * Request of the PROFILE service of the Elevation Profile Server QGIS Server plugin.
  *
  * @author    Sébastien Poudroux - Kheper 3D
  * @copyright 2026 Sébastien Poudroux - Kheper 3D
